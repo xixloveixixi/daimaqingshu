@@ -1,5 +1,7 @@
 <template>
   <div class="box2">
+    <!-- 关于背景图的传递
+    1、:style -->
     <div class="container" :style="containerStyle">
       <div class="text">
         <div class="inner">
@@ -14,7 +16,7 @@
 <script setup>  
 import { defineProps, computed } from 'vue';
 
-// 定义 props  
+// 3、定义 props(父传子)  
 const props = defineProps({
   background: {
     type: String,
@@ -22,7 +24,7 @@ const props = defineProps({
   }
 });
 
-// 使用 computed 来计算样式  
+// 2、使用 computed 来计算样式  
 const containerStyle = computed(() => ({
   backgroundImage: `url(${props.background})`,
   backgroundSize: 'cover',

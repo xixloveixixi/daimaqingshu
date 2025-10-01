@@ -18,7 +18,7 @@ const router = createRouter({
         },
         {
           path: '/main/storyline', // 同上
-          component: () => import('@/views/storyline/lineIndex.vue')
+          component: () => import('@/views/storyline/lineIndex.vue'),
         },
         {
           path: '/main/write', // 同上
@@ -29,6 +29,10 @@ const router = createRouter({
           component: () => import('@/views/end/endIndex.vue')
         }
       ]
+    },
+    {
+      path: '/main/storyline/line', // 同上
+      component: () => import('@/views/gotopage/goToNextPage.vue'),
     }
   ]
 })

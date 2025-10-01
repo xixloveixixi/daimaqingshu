@@ -1,7 +1,7 @@
 <script setup>
 import { useRouter } from 'vue-router'
 import musicIndex from '@/components/musicIndex.vue'
-
+import pianoIndex from '@/components/pianoIndex.vue'
 const router = useRouter()
 
 const goToPage = () => {
@@ -16,16 +16,7 @@ const goToPage = () => {
     </header>
 
     <main class="main-content">
-      <div class="piano">
-        <ul>
-          <li><img src="@/assets/picture/pic2.jpg" alt="" /><span>山外</span></li>
-          <li><img src="@/assets/picture/pic5.jpg" alt="" /><span>青春无恙</span></li>
-          <li><img src="@/assets/picture/pic7.jpg" alt="" /><span>仰望星云</span></li>
-          <li><img src="@/assets/picture/pic8.jpg" alt="" /><span>南方秋野，北方春茶</span></li>
-          <li><img src="@/assets/picture/pic9.jpg" alt="" /><span>有生之年</span></li>
-          <li><img src="@/assets/picture/pic12.jpg" alt="" /><span>嘉宾</span></li>
-        </ul>
-      </div>
+      <piano-index></piano-index>
       <div class="btn">
         <el-button type="warning" plain style="width: 200px" @click="goToPage"
           >从这里开始</el-button
@@ -58,57 +49,20 @@ const goToPage = () => {
 }
 
 .title {
-  font-size: 2.5rem;
-  background: linear-gradient(to right, #ffcc00, #ff9900);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.accordion {
-  width: 400px;
-  padding: 20px;
-  text-align: center;
-}
-.piano ul {
-  width: 900px;
-  height: 200px;
-  margin: 0 auto;
-  background-color: red;
-  /* 消去出去的部分 */
-  overflow: hidden;
-}
-.piano ul li {
-  float: left;
-  width: 100px;
-  height: 200px;
-  transition: width 0.5s;
-  position: relative;
-}
-ul li span {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 400px;
-  height: 10px;
-  background-color: rgba(0, 0, 0, 0.6);
-  color: #fff;
-  padding: 10px;
+  color: #f0f182;
+  font-size: 50px;
+  font-weight: 800; /*设置字体粗细*/
+  text-shadow: 1px 0px #ffd700, 1px 2px #fffacd, 3px 1px #ffd700, 2px 3px #fffacd, 4px 2px #ffd700,
+    4px 4px #fffacd, 5px 3px #ffd700, 5px 5px #fffacd, 7px 4px #ffd700, 6px 6px #fffacd,
+    8px 5px #ffd700, 7px 7px #fffacd, 9px 6px #ffd700, 9px 8px #fffacd, 11px 7px #ffd700; /*设置文字阴影*/
 }
 .btn {
   margin: 30px auto;
   text-align: center;
 }
-ul li img {
+.accordion {
   width: 400px;
-  height: 200px;
-}
-/* ul:hover li {
-  width: 100px;
-} */
-ul li:hover {
-  width: 400px;
-}
-ul li:hover span {
+  padding: 20px;
   text-align: center;
 }
 .musicContainer {

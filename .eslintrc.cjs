@@ -10,5 +10,11 @@ module.exports = {
   ],
   parserOptions: {
     ecmaVersion: 'latest'
-  }
+  },
+    'overrides': [
+      {
+        "files": ["**/*.html"],
+        "parser": "some-html-parser"
+      }
+    ]
 }

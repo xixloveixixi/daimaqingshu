@@ -1,6 +1,7 @@
 <template>
   <div class="container">
     <div class="box1">
+      <!-- 利用slot具名插槽来放置图片以及文字 -->
       <div class="picture"><slot name="image"></slot></div>
       <p><slot name="text"></slot></p>
     </div>
@@ -27,6 +28,7 @@
     }
     p {
       opacity: 1;
+      transition-duration: 2s;
     }
   }
   .picture {
